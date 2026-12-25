@@ -1,0 +1,109 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b31">
+  <meta name="description" content="KagazSaathi reads paper photos on your device, shows basic guidance in Telugu, Hindi, or English, and can read the result aloud.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KagazSaathi AI — Understand papers by voice">
+  <meta property="og:description" content="Read a paper photo on your device and hear basic guidance in Telugu, Hindi, or English.">
+  <title>KagazSaathi AI — Understand papers by voice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="KagazSaathi AI home">
+      <span class="brand-mark" aria-hidden="true">क</span>
+      <span>KagazSaathi AI<small data-i18n="brandLine">Your paper companion</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#samples" data-i18n="navExamples">Examples</a>
+      <a href="#how" data-i18n="navHow">How it works</a>
+      <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+    </nav>
+    <div class="language" role="group" aria-label="Choose language">
+      <button type="button" data-lang="te" aria-pressed="true">తెలుగు</button>
+      <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow" data-i18n="eyebrow">A simpler way to read important papers</div>
+        <h1 data-i18n="heroTitle">Show the photo.<br>Understand by voice.</h1>
+        <p class="hero-copy" data-i18n="heroCopy">Bills, forms, notices, and messages can be hard to understand. KagazSaathi is designed to explain them in everyday language.</p>
+        <p class="tagline" data-i18n="tagline">ఫోటో చూపించండి, వాయిస్‌లో అర్థం చేసుకోండి.</p>
+        <div class="hero-note" id="privacy">
+          <span class="note-icon" aria-hidden="true">i</span>
+          <span><b data-i18n="privacyTitle">Privacy first.</b> <span data-i18n="privacyCopy">This demo keeps your photo in this browser. Never use real Aadhaar, OTP, password, or card details in a demo.</span></span>
+        </div>
+      </div>
+
+      <section class="hero-card" aria-labelledby="uploadTitle">
+        <div class="card-top">
+          <strong id="uploadTitle" data-i18n="uploadTitle">Try a paper</strong>
+          <span class="demo-tag" data-i18n="demoTag">Demo mode</span>
+        </div>
+        <div class="upload">
+          <div class="upload-icon" aria-hidden="true">▤</div>
+          <h2 data-i18n="uploadHeading">Choose a photo</h2>
+          <p data-i18n="uploadCopy">Choose a clear photo. Text reading runs on this device; simple guidance uses safety rules.</p>
+          <label class="primary" for="paperPhoto"><span aria-hidden="true">＋</span><span data-i18n="choosePhoto">Choose photo</span></label>
+          <input class="file-input" id="paperPhoto" type="file" accept="image/jpeg,image/png,image/webp">
+          <div class="file-name" id="fileName" aria-live="polite"></div>
+          <img class="preview" id="photoPreview" alt="Selected paper preview">
+          <button class="analyze-button" id="analyzeButton" type="button" disabled data-ocr="analyzeButton">Read and explain</button>
+          <p class="ocr-status" id="ocrStatus" role="status" aria-live="polite" data-ocr="ocrHint">Choose English, Telugu, or Hindi above to set the reading language.</p>
+        </div>
+        <div class="local-note"><span aria-hidden="true">●</span><span data-i18n="localNote">The photo stays on this device. No API key is needed. OCR can make mistakes, so check the original.</span></div>
+      </section>
+    </section>
+
+    <section class="section" id="samples">
+      <div class="section-head">
+        <h2 data-i18n="sampleTitle">Try an example</h2>
+        <p data-i18n="sampleIntro">Choose a sample to see the kind of short, spoken guidance KagazSaathi is designed to give.</p>
+      </div>
+      <div class="samples">
+        <button class="sample" type="button" data-sample="bill"><span class="sample-icon" aria-hidden="true">▤</span><h3 data-i18n="billTitle">Electricity bill</h3><p data-i18n="billCopy">Understand the paper and find the next step.</p></button>
+        <button class="sample" type="button" data-sample="notice"><span class="sample-icon" aria-hidden="true">▣</span><h3 data-i18n="noticeTitle">School notice</h3><p data-i18n="noticeCopy">See what the notice asks you to do.</p></button>
+        <button class="sample warning" type="button" data-sample="scam"><span class="sample-icon" aria-hidden="true">!</span><h3 data-i18n="scamTitle">Suspicious message</h3><p data-i18n="scamCopy">Learn why an OTP request can be a warning sign.</p></button>
+      </div>
+    </section>
+
+    <section class="result-wrap" aria-live="polite">
+      <article class="result" id="result">
+        <div class="result-header"><div><h2 id="resultHeading"></h2><p id="resultSubheading"></p></div><button class="listen" id="listenButton" type="button">🔊 <span data-i18n="listen">Listen</span></button></div>
+        <div class="result-grid">
+          <div class="result-item"><h3 data-i18n="whatIsThis">What is this?</h3><p id="resultType"></p></div>
+          <div class="result-item"><h3 data-i18n="meaning">What it means</h3><p id="resultMeaning"></p></div>
+          <div class="result-item"><h3 data-i18n="nextSteps">What to do next</h3><ul id="resultSteps"></ul></div>
+          <div class="result-item"><h3 data-i18n="warningTitle">Safety note</h3><div class="warning-box" id="resultWarning"></div></div>
+        </div>
+        <details class="recognized-wrap" id="recognizedWrap" hidden>
+          <summary data-ocr="recognizedLabel">Text read from the photo</summary>
+          <pre id="recognizedText"></pre>
+        </details>
+        <div class="disclaimer" data-i18n="disclaimer">Example only. This demo does not read or verify real documents. Confirm important medical, legal, or financial decisions with the right professional or office.</div>
+      </article>
+    </section>
+
+    <section class="steps" id="how">
+      <div class="section-head"><h2 data-i18n="howTitle">How KagazSaathi works</h2><p data-i18n="howCopy">Text is read in your browser with OCR. Simple local rules provide basic guidance and voice playback.</p></div>
+      <div class="steps-grid">
+        <div class="step"><b data-i18n="stepOneTitle">1. Add a photo</b><p data-i18n="stepOneCopy">Choose a paper photo or use your phone camera.</p></div>
+        <div class="step"><b data-i18n="stepTwoTitle">2. Read a simple explanation</b><p data-i18n="stepTwoCopy">Get only details that are clearly visible, in your chosen language.</p></div>
+        <div class="step"><b data-i18n="stepThreeTitle">3. Listen and take the next step</b><p data-i18n="stepThreeCopy">Hear a short explanation and practical next steps.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span>© <span id="year"></span> KagazSaathi AI · <span data-i18n="footerStatus">MVP design prototype</span></span><a href="https://github.com/pvnharsha10-dotcom/pavan-harsha" target="_blank" rel="noreferrer">GitHub project ↗</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
