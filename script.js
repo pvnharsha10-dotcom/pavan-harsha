@@ -1,74 +1,122 @@
 ﻿const text = {
   en: {
+    pageTitle:"KagazSaathi AI — Understand papers by voice",metaDescription:"Read everyday paper photos on your device, ask Gemini in your language, and listen to a simple answer.",githubProject:"GitHub project ↗",
     brandLine:"Your paper companion",navExamples:"Examples",navHow:"How it works",navPrivacy:"Privacy",
     trustEyebrow:"Made with care",trustTitle:"Helpful by design. Honest about its limits.",trustIntro:"Simple support for everyday papers, with privacy in mind and clear guidance when something is uncertain.",
     trustPrivacyTitle:"Your photo stays in your browser",trustPrivacyCopy:"The selected photo is processed on this device. This website does not upload or save it.",
     trustLanguageTitle:"Helpful in your language",trustLanguageCopy:"Choose Telugu, Hindi, or English, then listen with your browser's voice.",
     trustHonestyTitle:"Clear about uncertainty",trustHonestyCopy:"OCR and simple rules can miss details. Check important words and amounts on the original paper.",
+    voiceEyebrow:"Talk with KagazSaathi",voiceTitle:"Ask a question. Hear a simple answer.",voiceIntro:"Speak or type in Telugu, Hindi, or English. Gemini answers can be read aloud.",
+    voiceWelcome:"Ask a general question here. To ask about a paper, choose to include the text read from your photo.",voiceQuestion:"Your question",voicePlaceholder:"Type a question or use the microphone",voiceMic:"Speak",voiceStopMic:"Stop",voiceSend:"Ask Gemini",
+    voiceIncludeDoc:"Include the text read from my photo with this question",voiceAutoSpeak:"Read Gemini replies aloud",voicePrivacy:"When you tap Speak, your browser may send audio for speech recognition. Your question text is sent to Google Gemini; checked photo text is sent too. Gemini's free tier may use submitted content to improve Google products. Do not send identity, medical, banking, tax, password, or OTP details.",voiceYou:"You",voiceAssistant:"KagazSaathi",
+    voiceMicUnsupported:"Voice input is not supported in this browser. You can type your question.",voiceMicPermission:"Microphone access was blocked. Allow it in Chrome settings or type your question.",voiceListening:"Listening…",voiceThinking:"Gemini is replying…",voiceError:"The reply could not be loaded. Check the connection and try again.",voiceNotReady:"The Gemini connection is not set up yet.",voiceEmpty:"Please type or speak a question first.",voiceReplyError:"Gemini could not reply just now. Please try again.",
     eyebrow:"A simpler way to read important papers",heroTitle:"Show the photo.<br>Understand by voice.",
     heroCopy:"Bills, forms, notices, and messages can be hard to understand. KagazSaathi reads a photo on this device and offers simple safety guidance.",
     tagline:"Show the photo. Understand by voice.",privacyTitle:"Privacy first.",privacyCopy:"Your photo is processed in this browser and is not uploaded or saved by this website. OCR can misread text. Avoid identity, medical, banking, and tax papers.",
     uploadTitle:"Try a paper",demoTag:"On-device OCR",uploadHeading:"Choose a photo",uploadCopy:"Choose a clear photo. Text reading runs on this device; simple guidance uses safety rules.",
-    choosePhoto:"Choose photo",localNote:"The photo stays on this device. No API key is needed. OCR can make mistakes, so check the original.",
+    choosePhoto:"Choose photo",localNote:"OCR keeps the photo on this device. Gemini chat sends your question; photo text is sent only if you choose it. Do not share private details.",
     sampleTitle:"Try an example",sampleIntro:"Choose a sample to see the kind of short, spoken guidance KagazSaathi is designed to give.",
     billTitle:"Electricity bill",billCopy:"Understand the paper and find the next step.",noticeTitle:"School notice",noticeCopy:"See what the notice asks you to do.",
     scamTitle:"Suspicious message",scamCopy:"Learn why an OTP request can be a warning sign.",listen:"Listen",
     whatIsThis:"What is this?",meaning:"What it means",nextSteps:"What to do next",warningTitle:"Safety note",
-    disclaimer:"OCR and simple rules can be wrong. This is not a real AI model or document verification. Confirm important medical, legal, or financial details with the official office.",
-    howTitle:"How KagazSaathi works",howCopy:"Text is read in your browser with OCR. Simple local rules provide basic guidance and voice playback.",
+    disclaimer:"OCR and Gemini can be wrong. This is not document verification or official advice. Confirm important medical, legal, or financial details with the relevant office.",
+    howTitle:"How KagazSaathi works",howCopy:"OCR reads the photo in your browser. Optional Gemini chat can answer in your chosen language; browser voice can read replies aloud.",
     stepOneTitle:"1. Add a photo",stepOneCopy:"Choose a paper photo or use your phone camera.",
     stepTwoTitle:"2. Check the result",stepTwoCopy:"Review the extracted text and basic guidance in your chosen language.",
     stepThreeTitle:"3. Listen and take the next step",stepThreeCopy:"Hear a short explanation and practical next steps.",
-    footerStatus:"Working OCR MVP · no generative AI",photoSelected:"Photo preview is ready. You can read it on this device.",
+    footerStatus:"On-device OCR + Gemini voice chat",photoSelected:"Photo preview is ready. You can read it on this device.",
     sampleOnly:"This is sample information. No real document was checked.",noSpeech:"Voice playback is not available in this browser."
   },
   te: {
+    pageTitle:"కాగజ్‌సాథి AI — పత్రాలను వాయిస్‌తో అర్థం చేసుకోండి",metaDescription:"రోజువారీ పత్రాల ఫోటోను పరికరంలో చదివి, Geminiని మీ భాషలో అడిగి, సమాధానం వినండి.",githubProject:"GitHub ప్రాజెక్ట్ ↗",
     brandLine:"మీ పత్రాల సహాయకుడు",navExamples:"ఉదాహరణలు",navHow:"ఎలా పనిచేస్తుంది",navPrivacy:"గోప్యత",
     trustEyebrow:"శ్రద్ధతో రూపొందించాం",trustTitle:"ఉపయోగకరంగా, గోప్యతతో, పరిమితులపై స్పష్టంగా.",trustIntro:"రోజువారీ పత్రాల కోసం సరళమైన సహాయం; గోప్యత, అనిశ్చితి గురించి స్పష్టమైన సమాచారం.",
     trustPrivacyTitle:"మీ ఫోటో మీ బ్రౌజర్‌లోనే ఉంటుంది",trustPrivacyCopy:"ఎంచుకున్న ఫోటో ఈ పరికరంలో ప్రాసెస్ అవుతుంది. ఈ వెబ్‌సైట్ దాన్ని అప్‌లోడ్ చేయదు లేదా సేవ్ చేయదు.",
     trustLanguageTitle:"మీ భాషలో సహాయం",trustLanguageCopy:"తెలుగు, హిందీ లేదా ఇంగ్లీష్ ఎంచుకుని, బ్రౌజర్ వాయిస్‌తో ఫలితాన్ని వినండి.",
     trustHonestyTitle:"అనిశ్చితి గురించి స్పష్టత",trustHonestyCopy:"OCR, సాధారణ నియమాలు వివరాలను తప్పుగా చదవవచ్చు. ముఖ్యమైన పదాలు, మొత్తాలను అసలు పత్రంలో చూడండి.",
+    voiceEyebrow:"కాగజ్‌సాథితో మాట్లాడండి",voiceTitle:"ప్రశ్న అడగండి. సులభమైన సమాధానం వినండి.",voiceIntro:"తెలుగు, హిందీ లేదా ఇంగ్లీష్‌లో మాట్లాడండి లేదా టైప్ చేయండి. Gemini సమాధానాన్ని వాయిస్‌లో చదవగలదు.",
+    voiceWelcome:"ఇక్కడ సాధారణ ప్రశ్న అడగండి. పత్రం గురించి అడగాలంటే, ఫోటో నుంచి చదివిన టెక్స్ట్‌ను పంపేందుకు ఎంచుకోండి.",voiceQuestion:"మీ ప్రశ్న",voicePlaceholder:"ప్రశ్న టైప్ చేయండి లేదా మైక్రోఫోన్ వాడండి",voiceMic:"మాట్లాడండి",voiceStopMic:"ఆపండి",voiceSend:"Geminiని అడగండి",
+    voiceIncludeDoc:"ఈ ప్రశ్నతో పాటు నా ఫోటో నుంచి చదివిన టెక్స్ట్‌ను పంపండి",voiceAutoSpeak:"Gemini సమాధానాలను వాయిస్‌లో చదవండి",voicePrivacy:"మాట్లాడండి నొక్కినప్పుడు వాయిస్ గుర్తింపు కోసం మీ బ్రౌజర్ ఆడియోను పంపవచ్చు. మీ ప్రశ్న Google Geminiకి వెళ్తుంది; ఎంచుకున్న ఫోటో టెక్స్ట్ కూడా పంపబడుతుంది. Gemini ఉచిత స్థాయిలో పంపిన కంటెంట్ Google ఉత్పత్తులను మెరుగుపరచడానికి ఉపయోగించవచ్చు. గుర్తింపు, వైద్య, బ్యాంకింగ్, పన్ను, పాస్‌వర్డ్ లేదా OTP వివరాలు పంపవద్దు.",voiceYou:"మీరు",voiceAssistant:"కాగజ్‌సాథి",
+    voiceMicUnsupported:"ఈ బ్రౌజర్‌లో వాయిస్ ఇన్‌పుట్ లేదు. మీ ప్రశ్నను టైప్ చేయవచ్చు.",voiceMicPermission:"మైక్రోఫోన్ అనుమతి లేదు. Chrome సెట్టింగ్‌లో అనుమతించండి లేదా టైప్ చేయండి.",voiceListening:"వింటోంది…",voiceThinking:"Gemini సమాధానం ఇస్తోంది…",voiceError:"సమాధానం లోడ్ కాలేదు. కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.",voiceNotReady:"Gemini కనెక్షన్ ఇంకా సెటప్ కాలేదు.",voiceEmpty:"ముందుగా ప్రశ్న టైప్ చేయండి లేదా మాట్లాడండి.",voiceReplyError:"Gemini ఇప్పుడే సమాధానం ఇవ్వలేకపోయింది. మళ్లీ ప్రయత్నించండి.",
     eyebrow:"ముఖ్యమైన పత్రాలను సులభంగా అర్థం చేసుకోండి",heroTitle:"ఫోటో చూపించండి.<br>వాయిస్‌లో అర్థం చేసుకోండి.",
     heroCopy:"బిల్లులు, ఫారాలు, నోటీసులు, సందేశాలు అర్థం చేసుకోవడం కష్టంగా ఉండొచ్చు. కాగజ్‌సాథి ఈ పరికరంలోనే ఫోటోను చదివి, సాధారణ భద్రత సూచనలు ఇస్తుంది.",
     tagline:"ఫోటో చూపించండి, వాయిస్‌లో అర్థం చేసుకోండి.",privacyTitle:"ముందుగా గోప్యత.",privacyCopy:"మీ ఫోటో ఈ బ్రౌజర్‌లోనే ప్రాసెస్ అవుతుంది; ఈ వెబ్‌సైట్ దాన్ని అప్‌లోడ్ లేదా సేవ్ చేయదు. OCR తప్పుగా చదవవచ్చు. గుర్తింపు, వైద్య, బ్యాంకింగ్, పన్ను పత్రాలను వాడకండి.",
     uploadTitle:"ఒక పత్రాన్ని ప్రయత్నించండి",demoTag:"పరికరంలో OCR",uploadHeading:"ఫోటో ఎంచుకోండి",uploadCopy:"స్పష్టమైన ఫోటో ఎంచుకోండి. టెక్స్ట్ చదవడం ఈ పరికరంలోనే జరుగుతుంది; సాధారణ సూచనలు భద్రత నియమాల ఆధారంగా ఉంటాయి.",
-    choosePhoto:"ఫోటో ఎంచుకోండి",localNote:"ఫోటో ఈ పరికరంలోనే ఉంటుంది. API కీ అవసరం లేదు. OCR తప్పులు చేయవచ్చు, కాబట్టి అసలు పత్రాన్ని చూడండి.",
+    choosePhoto:"ఫోటో ఎంచుకోండి",localNote:"OCR ఫోటోను ఈ పరికరంలోనే ఉంచుతుంది. Geminiకి మీ ప్రశ్న మాత్రమే వెళ్తుంది; ఫోటో టెక్స్ట్ మీరు ఎంచుకుంటేనే పంపబడుతుంది. వ్యక్తిగత వివరాలు పంపవద్దు.",
     sampleTitle:"ఒక ఉదాహరణ చూడండి",sampleIntro:"కాగజ్‌సాథి ఇవ్వాలనుకునే చిన్న వాయిస్ సూచన ఎలా ఉంటుందో చూడటానికి ఒక నమూనాను ఎంచుకోండి.",
     billTitle:"విద్యుత్ బిల్లు",billCopy:"పత్రం అర్థం చేసుకుని తదుపరి పని తెలుసుకోండి.",noticeTitle:"పాఠశాల నోటీసు",noticeCopy:"నోటీసు ఏమి చేయమంటుందో తెలుసుకోండి.",
     scamTitle:"అనుమానాస్పద సందేశం",scamCopy:"OTP అడగడం ఎందుకు ప్రమాద సూచనో తెలుసుకోండి.",listen:"వినండి",
     whatIsThis:"ఇది ఏమిటి?",meaning:"దీని అర్థం ఏమిటి?",nextSteps:"తర్వాత ఏమి చేయాలి?",warningTitle:"భద్రత సూచన",
-    disclaimer:"OCR మరియు సాధారణ నియమాలు తప్పు కావచ్చు. ఇది నిజమైన AI మోడల్ కాదు, పత్రాల ధృవీకరణ కూడా కాదు. వైద్య, చట్టపరమైన లేదా ఆర్థిక వివరాలను అధికారిక కార్యాలయంతో నిర్ధారించండి.",
-    howTitle:"కాగజ్‌సాథి ఎలా పనిచేస్తుంది",howCopy:"మీ బ్రౌజర్‌లో OCR ద్వారా టెక్స్ట్ చదువుతుంది. సాధారణ స్థానిక నియమాలు ప్రాథమిక సూచనలు, వాయిస్ చదవడాన్ని అందిస్తాయి.",
+    disclaimer:"OCR లేదా Gemini తప్పు కావచ్చు. ఇది పత్రాల ధృవీకరణ లేదా అధికారిక సలహా కాదు. ముఖ్యమైన వైద్య, చట్టపరమైన లేదా ఆర్థిక వివరాలను సంబంధిత కార్యాలయంలో నిర్ధారించండి.",
+    howTitle:"కాగజ్‌సాథి ఎలా పనిచేస్తుంది",howCopy:"మీ బ్రౌజర్‌లో OCR ఫోటోను చదువుతుంది. Gemini చాట్ మీ భాషలో సమాధానం ఇవ్వగలదు; బ్రౌజర్ ఆ సమాధానాన్ని వాయిస్‌లో చదువుతుంది.",
     stepOneTitle:"1. ఫోటో పెట్టండి",stepOneCopy:"పత్రం ఫోటో ఎంచుకోండి లేదా ఫోన్ కెమెరా వాడండి.",
     stepTwoTitle:"2. ఫలితాన్ని చూడండి",stepTwoCopy:"సేకరించిన టెక్స్ట్, ప్రాథమిక సూచనలను మీ భాషలో పరిశీలించండి.",
     stepThreeTitle:"3. విని తదుపరి పని చేయండి",stepThreeCopy:"చిన్న వివరణ, ఉపయోగకరమైన తదుపరి చర్యలు వినండి.",
-    footerStatus:"OCR నమూనా · జనరేటివ్ AI లేదు",photoSelected:"ఫోటో ప్రివ్యూ సిద్ధంగా ఉంది. ఈ పరికరంలో చదవవచ్చు.",
+    footerStatus:"పరికరంలో OCR + Gemini వాయిస్ చాట్",photoSelected:"ఫోటో ప్రివ్యూ సిద్ధంగా ఉంది. ఈ పరికరంలో చదవవచ్చు.",
     sampleOnly:"ఇది నమూనా సమాచారం. నిజమైన పత్రాన్ని తనిఖీ చేయలేదు.",noSpeech:"ఈ బ్రౌజర్‌లో వాయిస్ చదవడం అందుబాటులో లేదు."
   },
   hi: {
+    pageTitle:"कागज़साथी AI — कागज़ों को आवाज़ से समझें",metaDescription:"रोज़मर्रा के कागज़ की फोटो डिवाइस पर पढ़ें, Gemini से अपनी भाषा में पूछें और जवाब सुनें।",githubProject:"GitHub प्रोजेक्ट ↗",
     brandLine:"आपके कागज़ों का साथी",navExamples:"उदाहरण",navHow:"कैसे काम करता है",navPrivacy:"गोपनीयता",
     trustEyebrow:"सोच-समझकर बनाया",trustTitle:"काम का सहारा, गोपनीयता के साथ और सीमाओं पर साफ़ बात।",trustIntro:"रोज़मर्रा के कागज़ों के लिए आसान मदद, गोपनीयता की साफ़ जानकारी और अनिश्चित बातों पर ईमानदार सुझाव।",
     trustPrivacyTitle:"आपकी फोटो ब्राउज़र में ही रहती है",trustPrivacyCopy:"चुनी हुई फोटो इसी डिवाइस पर प्रोसेस होती है। वेबसाइट इसे अपलोड या सेव नहीं करती।",
     trustLanguageTitle:"अपनी भाषा में मदद",trustLanguageCopy:"तेलुगु, हिन्दी या English चुनें और ब्राउज़र की आवाज़ से नतीजा सुनें।",
     trustHonestyTitle:"अनिश्चितता की साफ़ जानकारी",trustHonestyCopy:"OCR और आसान नियम कुछ बातें गलत पढ़ सकते हैं। ज़रूरी शब्द और राशि असली कागज़ से मिलाएँ।",
+    voiceEyebrow:"कागज़साथी से बात करें",voiceTitle:"सवाल पूछें। आसान जवाब सुनें।",voiceIntro:"तेलुगु, हिन्दी या अंग्रेज़ी में बोलें या लिखें। Gemini का जवाब आवाज़ में सुना जा सकता है।",
+    voiceWelcome:"यहाँ सामान्य सवाल पूछें। किसी कागज़ के बारे में पूछने के लिए, फोटो से पढ़ा गया टेक्स्ट भेजने का विकल्प चुनें।",voiceQuestion:"आपका सवाल",voicePlaceholder:"सवाल लिखें या माइक्रोफ़ोन इस्तेमाल करें",voiceMic:"बोलें",voiceStopMic:"रोकें",voiceSend:"Gemini से पूछें",
+    voiceIncludeDoc:"इस सवाल के साथ मेरी फोटो से पढ़ा गया टेक्स्ट भेजें",voiceAutoSpeak:"Gemini के जवाब आवाज़ में पढ़ें",voicePrivacy:"बोलें बटन दबाने पर आवाज़ पहचानने के लिए आपका ब्राउज़र ऑडियो भेज सकता है। आपका सवाल Google Gemini को भेजा जाता है; चुना हुआ फोटो-टेक्स्ट भी भेजा जाएगा। Gemini के मुफ़्त स्तर पर सामग्री Google के उत्पादों को बेहतर बनाने के लिए इस्तेमाल हो सकती है। पहचान, मेडिकल, बैंक, टैक्स, पासवर्ड या OTP की जानकारी न भेजें।",voiceYou:"आप",voiceAssistant:"कागज़साथी",
+    voiceMicUnsupported:"इस ब्राउज़र में आवाज़ से लिखना उपलब्ध नहीं है। आप सवाल टाइप कर सकते हैं।",voiceMicPermission:"माइक्रोफ़ोन की अनुमति नहीं मिली। Chrome सेटिंग में अनुमति दें या टाइप करें।",voiceListening:"सुन रहा है…",voiceThinking:"Gemini जवाब दे रहा है…",voiceError:"जवाब लोड नहीं हुआ। कनेक्शन जाँचकर फिर कोशिश करें।",voiceNotReady:"Gemini कनेक्शन अभी सेट नहीं है।",voiceEmpty:"पहले सवाल लिखें या बोलें।",voiceReplyError:"Gemini अभी जवाब नहीं दे पाया। फिर कोशिश करें।",
     eyebrow:"ज़रूरी कागज़ों को आसानी से समझें",heroTitle:"फोटो दिखाइए।<br>आवाज़ में समझिए।",
     heroCopy:"बिल, फ़ॉर्म, नोटिस और संदेश समझना मुश्किल हो सकता है। कागज़साथी इस डिवाइस पर फोटो पढ़कर आसान सुरक्षा सुझाव देता है।",
     tagline:"फोटो दिखाइए, आवाज़ में समझिए।",privacyTitle:"पहले गोपनीयता.",privacyCopy:"आपकी फोटो इसी ब्राउज़र में प्रोसेस होती है; यह वेबसाइट उसे अपलोड या सेव नहीं करती। OCR गलत पढ़ सकता है। पहचान, चिकित्सा, बैंक या टैक्स के कागज़ इस्तेमाल न करें।",
     uploadTitle:"एक कागज़ आज़माएँ",demoTag:"डिवाइस पर OCR",uploadHeading:"फोटो चुनें",uploadCopy:"साफ़ फोटो चुनें। टेक्स्ट इसी डिवाइस पर पढ़ा जाएगा; आसान सुझाव सुरक्षा नियमों पर आधारित हैं।",
-    choosePhoto:"फोटो चुनें",localNote:"फोटो इसी डिवाइस पर रहती है। API key की ज़रूरत नहीं। OCR गलती कर सकता है, इसलिए असली कागज़ जाँचें।",
+    choosePhoto:"फोटो चुनें",localNote:"OCR फोटो इसी डिवाइस पर रखता है। Gemini को आपका सवाल भेजा जाता है; फोटो का टेक्स्ट तभी जाएगा जब आप चुनेंगे। निजी जानकारी न भेजें।",
     sampleTitle:"एक उदाहरण आज़माएँ",sampleIntro:"नमूना चुनकर देखें कि कागज़साथी किस तरह छोटी, बोलकर सुनाई जाने वाली मदद देगा।",
     billTitle:"बिजली का बिल",billCopy:"कागज़ समझें और अगला कदम जानें।",noticeTitle:"स्कूल का नोटिस",noticeCopy:"जानें कि नोटिस आपसे क्या करने को कहता है।",
     scamTitle:"संदिग्ध संदेश",scamCopy:"जानें कि OTP माँगना खतरे का संकेत क्यों है।",listen:"सुनें",
     whatIsThis:"यह क्या है?",meaning:"इसका क्या मतलब है?",nextSteps:"अब क्या करें?",warningTitle:"सुरक्षा सूचना",
-    disclaimer:"OCR और आसान नियम गलत हो सकते हैं। यह असली AI मॉडल या कागज़ की पुष्टि नहीं है। मेडिकल, कानूनी या पैसे से जुड़ी जानकारी आधिकारिक कार्यालय से पक्की करें।",
-    howTitle:"कागज़साथी कैसे काम करता है",howCopy:"ब्राउज़र में OCR से टेक्स्ट पढ़ा जाता है। आसान स्थानीय नियम बुनियादी सुझाव और आवाज़ में पढ़ने की सुविधा देते हैं।",
+    disclaimer:"OCR या Gemini गलत हो सकते हैं। यह कागज़ की पुष्टि या आधिकारिक सलाह नहीं है। ज़रूरी मेडिकल, कानूनी या पैसे से जुड़ी जानकारी संबंधित कार्यालय से पक्की करें।",
+    howTitle:"कागज़साथी कैसे काम करता है",howCopy:"ब्राउज़र में OCR फोटो पढ़ता है। Gemini चैट चुनी भाषा में जवाब दे सकती है और ब्राउज़र उसे आवाज़ में पढ़ सकता है।",
     stepOneTitle:"1. फोटो जोड़ें",stepOneCopy:"कागज़ की फोटो चुनें या फोन का कैमरा इस्तेमाल करें।",
     stepTwoTitle:"2. नतीजा जाँचें",stepTwoCopy:"निकाला गया टेक्स्ट और बुनियादी सुझाव अपनी चुनी भाषा में देखें।",
     stepThreeTitle:"3. सुनें और आगे बढ़ें",stepThreeCopy:"छोटी जानकारी और काम के अगले कदम सुनें।",
-    footerStatus:"OCR MVP · जनरेटिव AI नहीं",photoSelected:"फोटो का प्रीव्यू तैयार है। इसे इसी डिवाइस पर पढ़ सकते हैं।",
+    footerStatus:"डिवाइस पर OCR + Gemini वॉइस चैट",photoSelected:"फोटो का प्रीव्यू तैयार है। इसे इसी डिवाइस पर पढ़ सकते हैं।",
     sampleOnly:"यह नमूना जानकारी है। असली कागज़ की जाँच नहीं हुई।",noSpeech:"इस ब्राउज़र में आवाज़ से पढ़ना उपलब्ध नहीं है।"
   }
 };
+
+const additionalText = {
+  en: {
+    heroTry:"Try the paper reader",heroExamples:"See examples",heroBuiltBy:"Built by",
+    heroReality:"On-device OCR · Optional Gemini chat · Demo",
+    scamCheckEyebrow:"Message safety check",scamCheckTitle:"Check a suspicious message",scamCheckIntro:"Paste a message after removing names, phone numbers, personal links, and account details. It will be sent to Google Gemini; on the free tier, submitted content may be used to improve Google products. Gemini can point out warning signs, but cannot prove a message is safe.",
+    scamCheckQuestion:"Message to review",scamCheckPlaceholder:"Paste a message with private details removed",scamCheckConsent:"I removed private details and understand this message will be sent to Google Gemini.",scamCheckSend:"Check warning signs",
+    scamCheckWait:"Gemini is checking for warning signs…",scamCheckError:"Could not check this message. Check the connection and try again.",scamCheckSetup:"Gemini is not connected yet.",
+    creatorEyebrow:"About the creator",creatorTitle:"Built by Pavan Harsha Sala",creatorCopy:"I created KagazSaathi to make everyday papers easier to understand through simple language, local languages, and voice.",creatorLink:"View the project on GitHub ↗",
+    sampleBillName:"Synthetic sample bill",sampleBillLabel:"SAMPLE DATA · NOT A REAL BILL",sampleBillFacts:"Printed sample values: <mark>₹1,240.00</mark> · due <mark>30 January 2027</mark>. Compare these with the OCR text below.",sampleBillPreparing:"Preparing the synthetic sample…",listenStop:"Stop",voiceMissingLanguage:"This device may not have a voice for the selected language. Check the text or choose another language."
+  },
+  te: {
+    heroTry:"పత్రం చదవండి",heroExamples:"ఉదాహరణలు చూడండి",heroBuiltBy:"రూపొందించినవారు",
+    heroReality:"పరికరంలో OCR · ఐచ్చిక Gemini చాట్ · డెమో",
+    scamCheckEyebrow:"సందేశ భద్రత తనిఖీ",scamCheckTitle:"అనుమానాస్పద సందేశాన్ని తనిఖీ చేయండి",scamCheckIntro:"పేర్లు, ఫోన్ నంబర్లు, వ్యక్తిగత లింకులు, ఖాతా వివరాలు తొలగించిన తర్వాత సందేశాన్ని పెట్టండి. ఇది Google Geminiకి పంపబడుతుంది; ఉచిత స్థాయిలో పంపిన కంటెంట్ Google ఉత్పత్తులను మెరుగుపరచడానికి ఉపయోగించవచ్చు. Gemini ప్రమాద సూచనలు చూపగలదు; సందేశం సురక్షితం అని నిర్ధారించలేడు.",
+    scamCheckQuestion:"తనిఖీ చేయాల్సిన సందేశం",scamCheckPlaceholder:"వ్యక్తిగత వివరాలు తొలగించిన సందేశాన్ని పెట్టండి",scamCheckConsent:"వ్యక్తిగత వివరాలను తొలగించాను; ఈ సందేశం Google Geminiకి పంపబడుతుందని అర్థం చేసుకున్నాను.",scamCheckSend:"ప్రమాద సూచనలు తనిఖీ చేయండి",
+    scamCheckWait:"ప్రమాద సూచనలను Gemini తనిఖీ చేస్తోంది…",scamCheckError:"సందేశాన్ని తనిఖీ చేయలేకపోయాం. కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.",scamCheckSetup:"Gemini ఇంకా కనెక్ట్ కాలేదు.",
+    creatorEyebrow:"రూపొందించిన వ్యక్తి గురించి",creatorTitle:"పవన్ హర్ష సాలా రూపొందించారు",creatorCopy:"రోజువారీ పత్రాలను సులభమైన భాష, స్థానిక భాషలు, వాయిస్ ద్వారా అర్థం చేసుకోవడంలో సహాయపడేందుకు కాగజ్‌సాథిని రూపొందించాను.",creatorLink:"GitHubలో ప్రాజెక్ట్ చూడండి ↗",
+    sampleBillName:"కృత్రిమ విద్యుత్ బిల్లు నమూనా",sampleBillLabel:"నమూనా సమాచారం · నిజమైన బిల్లు కాదు",sampleBillFacts:"నమూనాలో ముద్రించిన వివరాలు: <mark>₹1,240.00</mark> · చివరి తేదీ <mark>30 January 2027</mark>. దిగువ OCR టెక్స్ట్‌తో పోల్చండి.",sampleBillPreparing:"కృత్రిమ నమూనా సిద్ధం చేస్తోంది…",listenStop:"ఆపండి",voiceMissingLanguage:"ఈ పరికరంలో ఎంచుకున్న భాషకు వాయిస్ లేకపోవచ్చు. టెక్స్ట్ చూడండి లేదా మరో భాష ఎంచుకోండి."
+  },
+  hi: {
+    heroTry:"कागज़ पढ़ें",heroExamples:"उदाहरण देखें",heroBuiltBy:"निर्माता",
+    heroReality:"डिवाइस पर OCR · वैकल्पिक Gemini चैट · डेमो",
+    scamCheckEyebrow:"संदेश सुरक्षा जाँच",scamCheckTitle:"संदिग्ध संदेश की जाँच करें",scamCheckIntro:"नाम, फ़ोन नंबर, निजी लिंक और खाता विवरण हटाकर संदेश डालें। यह Google Gemini को भेजा जाएगा; मुफ़्त स्तर पर भेजी गई सामग्री Google उत्पादों को बेहतर बनाने के लिए उपयोग हो सकती है। Gemini खतरे के संकेत बता सकता है, पर यह साबित नहीं कर सकता कि संदेश सुरक्षित है।",
+    scamCheckQuestion:"जाँचने के लिए संदेश",scamCheckPlaceholder:"निजी जानकारी हटाकर संदेश डालें",scamCheckConsent:"मैंने निजी जानकारी हटा दी है और समझता हूँ कि यह संदेश Google Gemini को भेजा जाएगा।",scamCheckSend:"खतरे के संकेत जाँचें",
+    scamCheckWait:"Gemini खतरे के संकेत जाँच रहा है…",scamCheckError:"संदेश की जाँच नहीं हो सकी। कनेक्शन जाँचकर फिर कोशिश करें।",scamCheckSetup:"Gemini अभी कनेक्ट नहीं है।",
+    creatorEyebrow:"निर्माता के बारे में",creatorTitle:"पवन हर्ष साला द्वारा बनाया गया",creatorCopy:"मैंने कागज़साथी बनाया ताकि रोज़मर्रा के कागज़ सरल भाषा, स्थानीय भाषाओं और आवाज़ से समझना आसान हो।",creatorLink:"GitHub पर प्रोजेक्ट देखें ↗",
+    sampleBillName:"कृत्रिम बिजली बिल नमूना",sampleBillLabel:"नमूना जानकारी · असली बिल नहीं",sampleBillFacts:"नमूने पर छपे मान: <mark>₹1,240.00</mark> · अंतिम तारीख <mark>30 January 2027</mark>. नीचे OCR टेक्स्ट से मिलाएँ।",sampleBillPreparing:"कृत्रिम नमूना तैयार हो रहा है…",listenStop:"रोकें",voiceMissingLanguage:"इस डिवाइस में चुनी भाषा की आवाज़ शायद न हो। टेक्स्ट जाँचें या दूसरी भाषा चुनें।"
+  }
+};
+Object.assign(text.en, additionalText.en);
+Object.assign(text.te, additionalText.te);
+Object.assign(text.hi, additionalText.hi);
 
 const ocrLabels = {
   en: {
@@ -157,12 +205,20 @@ const examples = {
   }
 };
 
-let language = "te";
+let language = (() => {
+  try {
+    const saved = localStorage.getItem("kagaz-language");
+    return ["te", "hi", "en"].includes(saved) ? saved : "te";
+  } catch (error) { return "te"; }
+})();
 let spokenText = "";
 let photoUrl = null;
 let selectedPhoto = null;
 let lastRecognizedText = "";
 let recognizedLanguage = "te";
+let isSampleBill = false;
+let chatHistory = [];
+let activeRecognition = null;
 const result = document.getElementById("result");
 const toast = document.getElementById("toast");
 
@@ -173,11 +229,21 @@ function notify(message) {
 }
 function chooseLanguage(next) {
   language = next;
+  try { localStorage.setItem("kagaz-language", next); } catch (error) { /* storage can be disabled */ }
   document.documentElement.lang = next === "te" ? "te" : next === "hi" ? "hi" : "en";
+  document.title = text[next].pageTitle;
+  const description = document.querySelector('meta[name="description"]');
+  const socialDescription = document.querySelector('meta[property="og:description"]');
+  if (description) description.content = text[next].metaDescription;
+  if (socialDescription) socialDescription.content = text[next].metaDescription;
   document.querySelectorAll("[data-lang]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.lang === next)));
   document.querySelectorAll("[data-i18n]").forEach(element => {
     const value = text[next][element.dataset.i18n];
     if (value) element.innerHTML = value;
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+    const value = text[next][element.dataset.i18nPlaceholder];
+    if (value) element.placeholder = value;
   });
   applyOCRLabels();
   if (result.classList.contains("show") && result.dataset.kind === "ocr" && lastRecognizedText) {
@@ -207,13 +273,90 @@ function showExample(key) {
   result.scrollIntoView({behavior:"smooth",block:"nearest"});
 }
 document.querySelectorAll("[data-lang]").forEach(button => button.addEventListener("click", () => chooseLanguage(button.dataset.lang)));
-document.querySelectorAll("[data-sample]").forEach(button => button.addEventListener("click", () => showExample(button.dataset.sample)));
+document.querySelectorAll("[data-sample]").forEach(button => button.addEventListener("click", () => {
+  if (button.dataset.sample === "bill") loadSampleBill();
+  else showExample(button.dataset.sample);
+}));
 
 function applyOCRLabels() {
   document.querySelectorAll("[data-ocr]").forEach(element => {
     const value = ocrLabels[language][element.dataset.ocr];
     if (value) element.textContent = value;
   });
+}
+
+async function loadSampleBill() {
+  const status = document.getElementById("ocrStatus");
+  const button = document.getElementById("analyzeButton");
+  status.textContent = text[language].sampleBillPreparing;
+  button.disabled = true;
+  try {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1200;
+    canvas.height = 1500;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("Canvas is not available");
+    ctx.fillStyle = "#f3f1e8";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "#fffdf8";
+    ctx.fillRect(70, 55, 1060, 1390);
+    ctx.fillStyle = "#123b31";
+    ctx.fillRect(70, 55, 1060, 180);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "700 34px Arial, sans-serif";
+    ctx.fillText("SAMPLE DOCUMENT — NOT A REAL BILL", 115, 125);
+    ctx.font = "700 54px Arial, sans-serif";
+    ctx.fillText("ELECTRICITY BILL", 115, 205);
+    ctx.fillStyle = "#202b25";
+    ctx.font = "30px Arial, sans-serif";
+    ctx.fillText("Account: SAMPLE 0001", 120, 330);
+    ctx.fillText("Billing period: December 2026", 120, 400);
+    ctx.fillStyle = "#617269";
+    ctx.fillRect(120, 455, 960, 2);
+    ctx.fillStyle = "#202b25";
+    ctx.font = "700 35px Arial, sans-serif";
+    ctx.fillText("Amount due", 120, 555);
+    ctx.fillStyle = "#1f5948";
+    ctx.font = "700 66px 'Segoe UI', Arial, sans-serif";
+    ctx.fillText("₹ 1,240.00", 120, 650);
+    ctx.fillStyle = "#617269";
+    ctx.font = "24px Arial, sans-serif";
+    ctx.fillText("INR 1,240.00", 120, 695);
+    ctx.fillStyle = "#202b25";
+    ctx.font = "700 35px Arial, sans-serif";
+    ctx.fillText("Due date", 120, 765);
+    ctx.font = "40px Arial, sans-serif";
+    ctx.fillText("30 January 2027", 120, 830);
+    ctx.fillStyle = "#fff0dd";
+    ctx.fillRect(120, 930, 960, 120);
+    ctx.fillStyle = "#83551d";
+    ctx.font = "700 28px Arial, sans-serif";
+    ctx.fillText("SAMPLE VALUES ONLY — DO NOT USE FOR PAYMENT", 150, 1005);
+    ctx.fillStyle = "#617269";
+    ctx.font = "25px Arial, sans-serif";
+    ctx.fillText("This synthetic page is provided to demonstrate on-device OCR.", 120, 1150);
+    const png = await new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error("Sample image could not be made")), "image/png"));
+    if (photoUrl) URL.revokeObjectURL(photoUrl);
+    selectedPhoto = new File([png], "kagazsaathi-sample-bill.png", {type:"image/png"});
+    isSampleBill = true;
+    photoUrl = URL.createObjectURL(selectedPhoto);
+    const preview = document.getElementById("photoPreview");
+    preview.src = photoUrl;
+    preview.style.display = "block";
+    document.getElementById("fileName").textContent = text[language].sampleBillName;
+    document.getElementById("includeDocument").checked = false;
+    document.getElementById("includeDocument").disabled = true;
+    lastRecognizedText = "";
+    result.classList.remove("show");
+    delete result.dataset.kind;
+    delete result.dataset.example;
+    document.getElementById("recognizedWrap").hidden = true;
+    button.disabled = false;
+    document.getElementById("analyzeButton").click();
+  } catch (error) {
+    button.disabled = false;
+    status.textContent = ocrLabels[language].ocrFailed;
+  }
 }
 
 document.getElementById("paperPhoto").addEventListener("change", event => {
@@ -236,6 +379,7 @@ document.getElementById("paperPhoto").addEventListener("change", event => {
   }
   if (photoUrl) URL.revokeObjectURL(photoUrl);
   selectedPhoto = file;
+  isSampleBill = false;
   photoUrl = URL.createObjectURL(file);
   const image = document.getElementById("photoPreview");
   image.src = photoUrl;
@@ -244,6 +388,8 @@ document.getElementById("paperPhoto").addEventListener("change", event => {
   status.textContent = ocrLabels[language].ocrHint;
   analyzeButton.disabled = false;
   lastRecognizedText = "";
+  document.getElementById("includeDocument").checked = false;
+  document.getElementById("includeDocument").disabled = true;
   result.classList.remove("show");
   delete result.dataset.kind;
   delete result.dataset.example;
@@ -263,7 +409,7 @@ document.getElementById("analyzeButton").addEventListener("click", async () => {
   status.textContent = ocrLabels[language].ocrLoading;
   let worker;
   try {
-    const ocrLanguage = language === "te" ? "tel" : language === "hi" ? "hin" : "eng";
+    const ocrLanguage = isSampleBill ? "eng" : language === "te" ? "tel" : language === "hi" ? "hin" : "eng";
     worker = await window.Tesseract.createWorker(ocrLanguage, 1, {
       logger: message => {
         if (message.status === "recognizing text" && typeof message.progress === "number") {
@@ -278,8 +424,9 @@ document.getElementById("analyzeButton").addEventListener("click", async () => {
       return;
     }
     lastRecognizedText = recognized;
-    recognizedLanguage = language;
+    recognizedLanguage = isSampleBill ? "en" : language;
     showDocumentGuidance(recognized);
+    document.getElementById("includeDocument").disabled = false;
     status.textContent = ocrLabels[language].ocrReady;
   } catch (error) {
     status.textContent = ocrLabels[language].ocrFailed;
@@ -334,22 +481,44 @@ function showDocumentGuidance(recognized, shouldScroll = true) {
   }));
   document.getElementById("resultWarning").textContent = warning;
   document.getElementById("recognizedText").textContent = recognized;
+  document.getElementById("sampleBillFacts").hidden = !isSampleBill;
   document.getElementById("recognizedWrap").hidden = false;
   spokenText = `${heading}. ${meaning} ${steps.join(" ")} ${warning}`;
   result.classList.add("show");
   if (shouldScroll) result.scrollIntoView({behavior:"smooth", block:"nearest"});
 }
 
-document.getElementById("listenButton").addEventListener("click", () => {
+const listenButton = document.getElementById("listenButton");
+const listenLabel = listenButton.querySelector("span[data-i18n]");
+listenButton.setAttribute("aria-pressed","false");
+listenButton.addEventListener("click", () => {
   if (!("speechSynthesis" in window)) {
     notify(text[language].noSpeech);
     return;
   }
+  if (window.speechSynthesis.speaking) {
+    window.speechSynthesis.cancel();
+    listenButton.setAttribute("aria-pressed","false");
+    listenLabel.textContent = text[language].listen;
+    return;
+  }
+  if (!spokenText) return;
   window.speechSynthesis.cancel();
   const voice = new SpeechSynthesisUtterance(spokenText);
   voice.lang = language === "te" ? "te-IN" : language === "hi" ? "hi-IN" : "en-IN";
   voice.rate = 0.93;
+  const prefix = voice.lang.slice(0,2).toLowerCase();
+  const matchingVoice = window.speechSynthesis.getVoices().find(candidate => candidate.lang.toLowerCase().startsWith(prefix));
+  if (matchingVoice) voice.voice = matchingVoice;
+  else if (window.speechSynthesis.getVoices().length) notify(text[language].voiceMissingLanguage);
+  listenButton.setAttribute("aria-pressed","true");
+  listenLabel.textContent = text[language].listenStop;
+  voice.onend = voice.onerror = () => {
+    listenButton.setAttribute("aria-pressed","false");
+    listenLabel.textContent = text[language].listen;
+  };
   window.speechSynthesis.speak(voice);
 });
 document.getElementById("year").textContent = new Date().getFullYear();
-chooseLanguage("te");
+chooseLanguage(language);
+document.documentElement.classList.remove("i18n-pending");

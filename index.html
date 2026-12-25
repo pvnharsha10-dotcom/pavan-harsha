@@ -1,5 +1,5 @@
 ﻿<!doctype html>
-<html lang="en">
+<html lang="te" class="i18n-pending">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,6 +10,9 @@
   <meta property="og:title" content="KagazSaathi AI — Understand papers by voice">
   <meta property="og:description" content="Read a paper photo on your device and hear basic guidance in Telugu, Hindi, or English.">
   <title>KagazSaathi AI — Understand papers by voice</title>
+  <script>try{document.documentElement.lang=localStorage.getItem("kagaz-language")||"te";}catch{}setTimeout(()=>document.documentElement.classList.remove("i18n-pending"),2500);</script>
+  <style>html.i18n-pending body{visibility:hidden}</style>
+  <noscript><style>html.i18n-pending body{visibility:visible}</style></noscript>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -37,13 +40,19 @@
         <h1 data-i18n="heroTitle">Show the photo.<br>Understand by voice.</h1>
         <p class="hero-copy" data-i18n="heroCopy">Bills, forms, notices, and messages can be hard to understand. KagazSaathi is designed to explain them in everyday language.</p>
         <p class="tagline" data-i18n="tagline">ఫోటో చూపించండి, వాయిస్‌లో అర్థం చేసుకోండి.</p>
+        <p class="hero-reality" data-i18n="heroReality">On-device OCR · Optional Gemini chat · Demo</p>
+        <div class="hero-actions">
+          <a class="hero-cta" href="#try-paper" data-i18n="heroTry">Try the paper reader</a>
+          <a class="hero-cta secondary" href="#samples" data-i18n="heroExamples">See examples</a>
+        </div>
+        <p class="hero-byline"><span data-i18n="heroBuiltBy">Built by</span> <a href="#about">Pavan Harsha Sala</a></p>
         <div class="hero-note" id="privacy">
           <span class="note-icon" aria-hidden="true">i</span>
           <span><b data-i18n="privacyTitle">Privacy first.</b> <span data-i18n="privacyCopy">This demo keeps your photo in this browser. Never use real Aadhaar, OTP, password, or card details in a demo.</span></span>
         </div>
       </div>
 
-      <section class="hero-card" aria-labelledby="uploadTitle">
+      <section class="hero-card" id="try-paper" aria-labelledby="uploadTitle">
         <div class="card-top">
           <strong id="uploadTitle" data-i18n="uploadTitle">Try a paper</strong>
           <span class="demo-tag" data-i18n="demoTag">Demo mode</span>
@@ -113,9 +122,52 @@
         </div>
         <details class="recognized-wrap" id="recognizedWrap" hidden>
           <summary data-ocr="recognizedLabel">Text read from the photo</summary>
+          <p class="sample-highlights" id="sampleBillFacts" data-i18n="sampleBillFacts" hidden></p>
           <pre id="recognizedText"></pre>
         </details>
         <div class="disclaimer" data-i18n="disclaimer">Example only. This demo does not read or verify real documents. Confirm important medical, legal, or financial decisions with the right professional or office.</div>
+      </article>
+    </section>
+
+    <section class="voice-section" id="talk">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" data-i18n="voiceEyebrow">Talk with KagazSaathi</div>
+          <h2 data-i18n="voiceTitle">Ask a question. Hear a simple answer.</h2>
+        </div>
+        <p data-i18n="voiceIntro">Speak or type in Telugu, Hindi, or English. Answers come from Gemini and can be read aloud.</p>
+      </div>
+      <div class="voice-panel">
+        <div class="chat-log" id="chatLog" role="log" aria-live="polite" aria-relevant="additions">
+          <p class="chat-welcome" data-i18n="voiceWelcome">Ask a general question here. To ask about a paper, choose to include the text read from your photo.</p>
+        </div>
+        <form class="voice-form" id="chatForm">
+          <label class="chat-question" for="chatInput" data-i18n="voiceQuestion">Your question</label>
+          <textarea id="chatInput" name="question" rows="3" maxlength="1200" required data-i18n-placeholder="voicePlaceholder" placeholder="Type a question or use the microphone"></textarea>
+          <div class="chat-actions">
+            <button class="voice-button" id="micButton" type="button" aria-pressed="false"><span aria-hidden="true">🎙</span> <span data-i18n="voiceMic">Speak</span></button>
+            <button class="voice-send" id="sendButton" type="submit" data-i18n="voiceSend">Ask Gemini</button>
+          </div>
+        </form>
+        <label class="voice-option"><input id="includeDocument" type="checkbox" disabled> <span data-i18n="voiceIncludeDoc">Include the text read from my photo with this question</span></label>
+        <label class="voice-option"><input id="autoSpeak" type="checkbox" checked> <span data-i18n="voiceAutoSpeak">Read Gemini replies aloud</span></label>
+        <p class="voice-privacy" data-i18n="voicePrivacy">Your question is sent to Google Gemini. If you check the photo-text box, that extracted text is sent too. Gemini’s free tier may use submitted content to improve Google products. Don’t send identity, medical, banking, tax, password, or OTP details.</p>
+        <p class="voice-status" id="chatStatus" role="status" aria-live="polite"></p>
+      </div>
+      <article class="scam-checker">
+        <div class="scam-checker-head">
+          <div class="eyebrow" data-i18n="scamCheckEyebrow">Message safety check</div>
+          <h3 data-i18n="scamCheckTitle">Check a suspicious message</h3>
+          <p data-i18n="scamCheckIntro">Paste a message after removing names, phone numbers, personal links, and account details. Gemini can point out warning signs, but cannot prove a message is safe.</p>
+        </div>
+        <form id="scamForm">
+          <label class="chat-question" for="scamInput" data-i18n="scamCheckQuestion">Message to review</label>
+          <textarea id="scamInput" rows="4" maxlength="2000" required data-i18n-placeholder="scamCheckPlaceholder" placeholder="Paste a message with private details removed"></textarea>
+          <label class="voice-option scam-consent"><input id="scamConsent" type="checkbox" required> <span data-i18n="scamCheckConsent">I removed private details and understand this message will be sent to Google Gemini.</span></label>
+          <div class="chat-actions"><button class="voice-send" id="scamSend" type="submit" data-i18n="scamCheckSend">Check warning signs</button></div>
+        </form>
+        <p class="voice-status" id="scamStatus" role="status" aria-live="polite"></p>
+        <div class="scam-result" id="scamResult" aria-live="polite" hidden></div>
       </article>
     </section>
 
@@ -127,10 +179,24 @@
         <div class="step"><b data-i18n="stepThreeTitle">3. Listen and take the next step</b><p data-i18n="stepThreeCopy">Hear a short explanation and practical next steps.</p></div>
       </div>
     </section>
+    <section class="creator-section" id="about">
+      <div class="creator-mark" aria-hidden="true">PS</div>
+      <div class="creator-copy">
+        <div class="eyebrow" data-i18n="creatorEyebrow">About the creator</div>
+        <h2 data-i18n="creatorTitle">Built by Pavan Harsha Sala</h2>
+        <p data-i18n="creatorCopy">I created KagazSaathi to make everyday papers easier to understand through simple language, local languages, and voice.</p>
+        <div class="skill-list" aria-label="Project skills">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Tesseract.js OCR</span><span>Web Speech API</span><span>Gemini API</span>
+        </div>
+        <a class="creator-link" href="https://github.com/pvnharsha10-dotcom/pavan-harsha" target="_blank" rel="noreferrer" data-i18n="creatorLink">View the project on GitHub ↗</a>
+        <a class="creator-email" href="mailto:pavanharshasala@gmail.com">pavanharshasala@gmail.com</a>
+      </div>
+    </section>
   </main>
-  <footer><div class="footer-inner"><span>© <span id="year"></span> KagazSaathi AI · <span data-i18n="footerStatus">MVP design prototype</span></span><a href="https://github.com/pvnharsha10-dotcom/pavan-harsha" target="_blank" rel="noreferrer">GitHub project ↗</a></div></footer>
+  <footer><div class="footer-inner"><span>© <span id="year"></span> KagazSaathi AI · <span data-i18n="footerStatus">MVP design prototype</span></span><a href="https://github.com/pvnharsha10-dotcom/pavan-harsha" target="_blank" rel="noreferrer" data-i18n="githubProject">GitHub project ↗</a></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="voice.js" defer></script>
 </body>
 </html>

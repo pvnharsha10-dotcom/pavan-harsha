@@ -1,11 +1,12 @@
-Publish this static site for free with GitHub Pages
+Deploy the KagazSaathi talking-AI build with Vercel
 
-1. Upload index.html, styles.css, script.js, bill-photo.png, school-notice.png, and message-warning.png to the root of the repository you want to publish.
-2. In GitHub, open Settings > Pages.
-3. Under Build and deployment, choose Deploy from a branch, then select the main branch and /(root).
-4. Save. GitHub Pages will show the public URL when deployment finishes.
-5. In Google Search Console, verify the site and request indexing for the home page.
+1. Push the site files and the `api/chat.js` folder to the GitHub repository.
+2. In Vercel, import the `pavan-harsha` GitHub repository. Use the repository root as the project root; the HTML files and `api/` folder are already there.
+3. In the Vercel project, open Settings > Environment Variables and add `GEMINI_API_KEY` for Production. Add the key directly in Vercel; never commit it or paste it into public website code.
+4. Optionally add `GEMINI_MODEL` with value `gemini-3.8-flash`.
+5. Redeploy the project after adding the key.
+6. Check the deployed page and the `/api/chat` connection. Add a custom domain only after deciding on a registrar price and renewal terms.
 
-The public site uses Tesseract.js and its language files from public CDNs the first time someone reads a photo. The photo itself is processed in the browser and is not sent to the CDNs.
+Gemini free-tier requests may be used to improve Google's products. The page discloses this and asks before attaching OCR text. Do not send identity, medical, banking, tax, password, or OTP information.
 
-This build has no backend or API key. It performs OCR and basic keyword-based guidance; it is not a generative AI model, a verified scam detector, or an official document service.
+The current GitHub Pages URL does not run server functions. The Gemini forms need Vercel, and they will show a setup message until `GEMINI_API_KEY` is added there.
