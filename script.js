@@ -1,6 +1,10 @@
 ﻿const text = {
   en: {
     brandLine:"Your paper companion",navExamples:"Examples",navHow:"How it works",navPrivacy:"Privacy",
+    trustEyebrow:"Made with care",trustTitle:"Helpful by design. Honest about its limits.",trustIntro:"Simple support for everyday papers, with privacy in mind and clear guidance when something is uncertain.",
+    trustPrivacyTitle:"Your photo stays in your browser",trustPrivacyCopy:"The selected photo is processed on this device. This website does not upload or save it.",
+    trustLanguageTitle:"Helpful in your language",trustLanguageCopy:"Choose Telugu, Hindi, or English, then listen with your browser's voice.",
+    trustHonestyTitle:"Clear about uncertainty",trustHonestyCopy:"OCR and simple rules can miss details. Check important words and amounts on the original paper.",
     eyebrow:"A simpler way to read important papers",heroTitle:"Show the photo.<br>Understand by voice.",
     heroCopy:"Bills, forms, notices, and messages can be hard to understand. KagazSaathi reads a photo on this device and offers simple safety guidance.",
     tagline:"Show the photo. Understand by voice.",privacyTitle:"Privacy first.",privacyCopy:"Your photo is processed in this browser and is not uploaded or saved by this website. OCR can misread text. Avoid identity, medical, banking, and tax papers.",
@@ -20,6 +24,10 @@
   },
   te: {
     brandLine:"మీ పత్రాల సహాయకుడు",navExamples:"ఉదాహరణలు",navHow:"ఎలా పనిచేస్తుంది",navPrivacy:"గోప్యత",
+    trustEyebrow:"శ్రద్ధతో రూపొందించాం",trustTitle:"ఉపయోగకరంగా, గోప్యతతో, పరిమితులపై స్పష్టంగా.",trustIntro:"రోజువారీ పత్రాల కోసం సరళమైన సహాయం; గోప్యత, అనిశ్చితి గురించి స్పష్టమైన సమాచారం.",
+    trustPrivacyTitle:"మీ ఫోటో మీ బ్రౌజర్‌లోనే ఉంటుంది",trustPrivacyCopy:"ఎంచుకున్న ఫోటో ఈ పరికరంలో ప్రాసెస్ అవుతుంది. ఈ వెబ్‌సైట్ దాన్ని అప్‌లోడ్ చేయదు లేదా సేవ్ చేయదు.",
+    trustLanguageTitle:"మీ భాషలో సహాయం",trustLanguageCopy:"తెలుగు, హిందీ లేదా ఇంగ్లీష్ ఎంచుకుని, బ్రౌజర్ వాయిస్‌తో ఫలితాన్ని వినండి.",
+    trustHonestyTitle:"అనిశ్చితి గురించి స్పష్టత",trustHonestyCopy:"OCR, సాధారణ నియమాలు వివరాలను తప్పుగా చదవవచ్చు. ముఖ్యమైన పదాలు, మొత్తాలను అసలు పత్రంలో చూడండి.",
     eyebrow:"ముఖ్యమైన పత్రాలను సులభంగా అర్థం చేసుకోండి",heroTitle:"ఫోటో చూపించండి.<br>వాయిస్‌లో అర్థం చేసుకోండి.",
     heroCopy:"బిల్లులు, ఫారాలు, నోటీసులు, సందేశాలు అర్థం చేసుకోవడం కష్టంగా ఉండొచ్చు. కాగజ్‌సాథి ఈ పరికరంలోనే ఫోటోను చదివి, సాధారణ భద్రత సూచనలు ఇస్తుంది.",
     tagline:"ఫోటో చూపించండి, వాయిస్‌లో అర్థం చేసుకోండి.",privacyTitle:"ముందుగా గోప్యత.",privacyCopy:"మీ ఫోటో ఈ బ్రౌజర్‌లోనే ప్రాసెస్ అవుతుంది; ఈ వెబ్‌సైట్ దాన్ని అప్‌లోడ్ లేదా సేవ్ చేయదు. OCR తప్పుగా చదవవచ్చు. గుర్తింపు, వైద్య, బ్యాంకింగ్, పన్ను పత్రాలను వాడకండి.",
@@ -39,6 +47,10 @@
   },
   hi: {
     brandLine:"आपके कागज़ों का साथी",navExamples:"उदाहरण",navHow:"कैसे काम करता है",navPrivacy:"गोपनीयता",
+    trustEyebrow:"सोच-समझकर बनाया",trustTitle:"काम का सहारा, गोपनीयता के साथ और सीमाओं पर साफ़ बात।",trustIntro:"रोज़मर्रा के कागज़ों के लिए आसान मदद, गोपनीयता की साफ़ जानकारी और अनिश्चित बातों पर ईमानदार सुझाव।",
+    trustPrivacyTitle:"आपकी फोटो ब्राउज़र में ही रहती है",trustPrivacyCopy:"चुनी हुई फोटो इसी डिवाइस पर प्रोसेस होती है। वेबसाइट इसे अपलोड या सेव नहीं करती।",
+    trustLanguageTitle:"अपनी भाषा में मदद",trustLanguageCopy:"तेलुगु, हिन्दी या English चुनें और ब्राउज़र की आवाज़ से नतीजा सुनें।",
+    trustHonestyTitle:"अनिश्चितता की साफ़ जानकारी",trustHonestyCopy:"OCR और आसान नियम कुछ बातें गलत पढ़ सकते हैं। ज़रूरी शब्द और राशि असली कागज़ से मिलाएँ।",
     eyebrow:"ज़रूरी कागज़ों को आसानी से समझें",heroTitle:"फोटो दिखाइए।<br>आवाज़ में समझिए।",
     heroCopy:"बिल, फ़ॉर्म, नोटिस और संदेश समझना मुश्किल हो सकता है। कागज़साथी इस डिवाइस पर फोटो पढ़कर आसान सुरक्षा सुझाव देता है।",
     tagline:"फोटो दिखाइए, आवाज़ में समझिए।",privacyTitle:"पहले गोपनीयता.",privacyCopy:"आपकी फोटो इसी ब्राउज़र में प्रोसेस होती है; यह वेबसाइट उसे अपलोड या सेव नहीं करती। OCR गलत पढ़ सकता है। पहचान, चिकित्सा, बैंक या टैक्स के कागज़ इस्तेमाल न करें।",

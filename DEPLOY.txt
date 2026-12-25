@@ -1,0 +1,11 @@
+Publish this static site for free with GitHub Pages
+
+1. Upload index.html, styles.css, script.js, bill-photo.png, school-notice.png, and message-warning.png to the root of the repository you want to publish.
+2. In GitHub, open Settings > Pages.
+3. Under Build and deployment, choose Deploy from a branch, then select the main branch and /(root).
+4. Save. GitHub Pages will show the public URL when deployment finishes.
+5. In Google Search Console, verify the site and request indexing for the home page.
+
+The public site uses Tesseract.js and its language files from public CDNs the first time someone reads a photo. The photo itself is processed in the browser and is not sent to the CDNs.
+
+This build has no backend or API key. It performs OCR and basic keyword-based guidance; it is not a generative AI model, a verified scam detector, or an official document service.

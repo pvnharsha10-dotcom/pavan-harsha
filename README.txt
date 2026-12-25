@@ -6,6 +6,7 @@ What works
 - Read printed text with Tesseract.js in the browser.
 - Show basic keyword-based guidance and speak it with browser text-to-speech.
 - Try the sample bill, school notice, and suspicious-message examples.
+- View three original generated photos and privacy-first guidance notes.
 
 Privacy and limits
 - The photo is processed in this browser. This website does not upload or save it.
@@ -16,4 +17,4 @@ Privacy and limits
 
 Open index.html in Chrome to try it. The OCR needs an internet connection the first time so Chrome can load the Tesseract.js engine and language data.
 
-To publish as a free static site, upload index.html, styles.css, and script.js to the chosen GitHub repository, then enable GitHub Pages in Settings > Pages. If the files are in the repository root, choose Deploy from a branch, main, and /(root). GitHub will show the public website link there after it finishes publishing.
+To publish as a free static site, upload index.html, styles.css, script.js, bill-photo.png, school-notice.png, and message-warning.png to the root of the chosen GitHub repository, then enable GitHub Pages in Settings > Pages. Choose Deploy from a branch, main, and /(root). GitHub will show the public website link there after it finishes publishing.
